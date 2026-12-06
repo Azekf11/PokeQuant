@@ -5,38 +5,38 @@ extension: the main analysis (`analysis-v1`) is unchanged. Cardmarket `avg30` is
 the venue's average sale price over the last 30 days (EUR), converted to USD at
 the ECB reference rate. Derived statistics only (ADR 0009).
 
-Snapshot dates so far: 2026-11-15, 2026-11-22 (2 of 9 planned).
+Snapshot dates so far: 2026-11-15, 2026-11-22, 2026-12-06 (3 of 9 planned).
 
-## Q1. Break-even booster price b* on 2026-11-22 (USD, posterior mean [95 % interval])
+## Q1. Break-even booster price b* on 2026-12-06 (USD, posterior mean [95 % interval])
 
 | Set | Basis | Scenario | b* | Hit coverage | Holds (upper < 4.49) |
 |---|---|---|---|---|---|
-| Stellar Crown | tcgplayer_market | central | 1.38 [1.31, 1.45] | 98% | yes |
-| Stellar Crown | tcgplayer_market | gross | 4.35 [4.25, 4.46] | 98% | yes |
-| Stellar Crown | cardmarket_avg30_usd | central | 1.14 [1.08, 1.19] | 100% | yes |
-| Stellar Crown | cardmarket_avg30_usd | gross | 2.86 [2.78, 2.95] | 100% | yes |
-| Surging Sparks | tcgplayer_market | central | 1.03 [0.95, 1.11] | 100% | yes |
-| Surging Sparks | tcgplayer_market | gross | 3.48 [3.36, 3.60] | 100% | yes |
-| Surging Sparks | cardmarket_avg30_usd | central | 2.39 [2.29, 2.49] | 100% | yes |
-| Surging Sparks | cardmarket_avg30_usd | gross | 4.70 [4.56, 4.85] | 100% | no |
-| Destined Rivals | tcgplayer_market | central | 1.10 [1.01, 1.19] | 100% | yes |
-| Destined Rivals | tcgplayer_market | gross | 3.82 [3.69, 3.95] | 100% | yes |
-| Destined Rivals | cardmarket_avg30_usd | central | 1.66 [1.51, 1.81] | 100% | yes |
-| Destined Rivals | cardmarket_avg30_usd | gross | 3.39 [3.18, 3.60] | 100% | yes |
+| Stellar Crown | tcgplayer_market | central | 1.40 [1.33, 1.47] | 98% | yes |
+| Stellar Crown | tcgplayer_market | gross | 4.29 [4.19, 4.39] | 98% | yes |
+| Stellar Crown | cardmarket_avg30_usd | central | 1.13 [1.08, 1.19] | 100% | yes |
+| Stellar Crown | cardmarket_avg30_usd | gross | 2.85 [2.77, 2.94] | 100% | yes |
+| Surging Sparks | tcgplayer_market | central | 1.02 [0.94, 1.10] | 100% | yes |
+| Surging Sparks | tcgplayer_market | gross | 3.56 [3.45, 3.68] | 100% | yes |
+| Surging Sparks | cardmarket_avg30_usd | central | 2.24 [2.15, 2.34] | 100% | yes |
+| Surging Sparks | cardmarket_avg30_usd | gross | 4.50 [4.36, 4.64] | 100% | no |
+| Destined Rivals | tcgplayer_market | central | 1.16 [1.06, 1.25] | 100% | yes |
+| Destined Rivals | tcgplayer_market | gross | 3.93 [3.80, 4.06] | 100% | yes |
+| Destined Rivals | cardmarket_avg30_usd | central | 1.58 [1.43, 1.73] | 100% | yes |
+| Destined Rivals | cardmarket_avg30_usd | gross | 3.27 [3.06, 3.47] | 100% | yes |
 
-Exchange rate: 1.0990 USD per EUR (ECB, 2026-11-20).
+Exchange rate: 1.0801 USD per EUR (ECB, 2026-12-04).
 C1' is the central row, C2' the gross row (ADR 0014, item 3).
 
-## Q2. Price ratios over hit printings on 2026-11-22
+## Q2. Price ratios over hit printings on 2026-12-06
 
 | Set | Ratio | n | Median [95 % CI] | Quartiles | Implied haircut 1 - median |
 |---|---|---|---|---|---|
-| Stellar Crown | avg30_usd/tcgplayer_market | 49 | 0.98 [0.88, 1.01] | 0.78-1.09 | 0.02 |
-| Stellar Crown | avg30/cardmarket_trend | 50 | 1.01 [0.98, 1.04] | 0.97-1.05 | n/a |
-| Surging Sparks | avg30_usd/tcgplayer_market | 87 | 1.25 [1.20, 1.32] | 1.08-1.43 | -0.25 |
-| Surging Sparks | avg30/cardmarket_trend | 87 | 1.03 [1.01, 1.05] | 0.97-1.08 | n/a |
-| Destined Rivals | avg30_usd/tcgplayer_market | 79 | 1.24 [1.21, 1.33] | 1.11-1.47 | -0.24 |
-| Destined Rivals | avg30/cardmarket_trend | 79 | 1.03 [1.02, 1.04] | 0.99-1.08 | n/a |
+| Stellar Crown | avg30_usd/tcgplayer_market | 49 | 0.93 [0.87, 0.98] | 0.76-1.04 | 0.07 |
+| Stellar Crown | avg30/cardmarket_trend | 50 | 1.00 [0.98, 1.02] | 0.96-1.05 | n/a |
+| Surging Sparks | avg30_usd/tcgplayer_market | 87 | 1.23 [1.12, 1.27] | 1.03-1.38 | -0.23 |
+| Surging Sparks | avg30/cardmarket_trend | 87 | 1.01 [0.98, 1.03] | 0.94-1.07 | n/a |
+| Destined Rivals | avg30_usd/tcgplayer_market | 79 | 1.18 [1.10, 1.27] | 0.99-1.40 | -0.18 |
+| Destined Rivals | avg30/cardmarket_trend | 79 | 0.99 [0.97, 1.01] | 0.94-1.04 | n/a |
 
 Scenario haircuts for comparison: 0.15, 0.27, 0.30. The cross-venue ratio mixes two
 markets (EU, US) and two price types, so the implied haircut is descriptive only.
@@ -57,8 +57,14 @@ markets (EU, US) and two price types, so the implied haircut is descriptive only
 | 2026-11-22 | Surging Sparks | cardmarket_avg30_usd | 2.39 | 4.70 | yes | no |
 | 2026-11-22 | Destined Rivals | tcgplayer_market | 1.10 | 3.82 | yes | yes |
 | 2026-11-22 | Destined Rivals | cardmarket_avg30_usd | 1.66 | 3.39 | yes | yes |
+| 2026-12-06 | Stellar Crown | tcgplayer_market | 1.40 | 4.29 | yes | yes |
+| 2026-12-06 | Stellar Crown | cardmarket_avg30_usd | 1.13 | 2.85 | yes | yes |
+| 2026-12-06 | Surging Sparks | tcgplayer_market | 1.02 | 3.56 | yes | yes |
+| 2026-12-06 | Surging Sparks | cardmarket_avg30_usd | 2.24 | 4.50 | yes | no |
+| 2026-12-06 | Destined Rivals | tcgplayer_market | 1.16 | 3.93 | yes | yes |
+| 2026-12-06 | Destined Rivals | cardmarket_avg30_usd | 1.58 | 3.27 | yes | yes |
 
-**H4 (dates).** Not supported over 2 dates: C1' and C2' never change.
+**H4 (dates).** Not supported over 3 dates: C1' and C2' never change.
 
 ## V1. Relay check (TCGdex avg30 vs Cardmarket official price guide)
 
@@ -66,6 +72,7 @@ markets (EU, US) and two price types, so the implied haircut is descriptive only
 |---|---|---|---|---|---|
 | 2026-11-15 | 671 | 68.8% (below 95 %: flagged) | 93.4% | 2026-11-15T02:47:59+0100 | 2026-11-14T22 |
 | 2026-11-22 | 671 | 69.9% (below 95 %: flagged) | 90.3% | 2026-11-22T02:43:59+0100 | 2026-11-21T22 |
+| 2026-12-06 | 671 | 100.0% | 100.0% | 2026-12-05T21:14:39+0100 | 2026-12-06T15 |
 
 The pre-registered criterion is equality within 0.01 EUR. The 5 % column and
 the update times are a diagnostic added after the first run (not
